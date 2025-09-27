@@ -161,31 +161,5 @@ Bu repository aşağıdaki konuları kapsar:
 14. **Security** - Authentication ve authorization
 15. **CI/CD** - Continuous integration/deployment
 
-## 🛠️ Gereksinimler
 
-- Java 21+
-- Maven 3.6+
-- Docker & Docker Compose
-- Kubernetes cluster (opsiyonel)
-- MySQL 8.0+
 
-## 📖 Kullanım
-
-Her section kendi README dosyasına sahiptir ve adım adım talimatlar içerir. Projeyi çalıştırmak için:
-
-1. Repository'yi clone edin
-2. Gerekli bağımlılıkları yükleyin
-3. Database'i konfigüre edin
-4. Servisleri sırayla başlatın
-
-## 🤝 Katkıda Bulunma
-
-Bu eğitim projesi, microservices geliştirme sürecini öğrenmek için hazırlanmıştır. Katkılarınız için pull request'lerinizi bekliyoruz.
-
-## 📄 Lisans
-
-Bu proje eğitim amaçlıdır ve açık kaynak lisansı altındadır.
-
----
-
-**Not**: Bu repository, kapsamlı bir microservices eğitimi sürecinde öğrenilen tüm teknolojileri ve best practice'leri içermektedir. Her section, belirli bir konuyu derinlemesine ele alır ve uygulamalı örnekler sunar.
